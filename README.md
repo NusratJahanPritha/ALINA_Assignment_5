@@ -248,7 +248,11 @@ These files can be used to compare the five methods and create performance graph
 
 ## Video Demonstration
 
-[Watch the GMM Video Demonstration](demonstration/video_demonstration.mp4)
+The video demonstrates GMM-based taxiway marking detection,
+including original input images, saved ROI, yellow and white
+marking detection, and combined visualization.
+
+[Watch the GMM Video Demonstration](https://drive.google.com/file/d/1rf93emsGdBYjG6iinAfI41FDFjFIBbzX/view?usp=sharing)
 
 
 ## 9. Limitations
