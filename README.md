@@ -183,6 +183,34 @@ Fuzzy C-Means had the lowest average processing time, but faster processing did 
 
 The results suggest that clustering performance depends strongly on the algorithm, its parameters, and the method used to identify yellow and white clusters.
 
+
+## Performance Graphs
+
+### Average Processing Time
+
+![Processing Time](graphs/processing_time.png)
+
+Fuzzy C-Means has the lowest processing time, while DBSCAN is the slowest. GMM provides a reasonable balance between processing time and detection performance.
+
+### Yellow Marking Detection
+
+![Yellow Detection](graphs/yellow_presence.png)
+
+GMM produces yellow pixels in 92% of the frames, outperforming the other tested methods in terms of yellow pixel presence.
+
+### White Marking Detection
+
+![White Detection](graphs/white_presence.png)
+
+K-Means and Fuzzy C-Means produce white pixels in all frames, followed by GMM at 98%.
+
+### Overall Comparison
+
+GMM was selected as the most promising method because it produced consistent detections for both yellow and white markings.
+
+The detection percentages represent frames containing nonempty masks, not detection accuracy or recall.
+
+
 ## 8. Generated Outputs
 
 Each experiment saves results in:
