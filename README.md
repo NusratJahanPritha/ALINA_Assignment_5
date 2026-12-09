@@ -245,6 +245,12 @@ The `results.csv` file contains:
 
 These files can be used to compare the five methods and create performance graphs.
 
+
+## Video Demonstration
+
+[Watch the GMM Video Demonstration](demonstration/video_demonstration.mp4)
+
+
 ## 9. Limitations
 
 The current implementation has several limitations.
